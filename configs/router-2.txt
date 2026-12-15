@@ -1,0 +1,5 @@
+Router-2 - Office-2
+LAN Interface: 192.168.2.1/24
+WAN Link: 10.0.0.2/30
+IPv6 LAN: 2001:db8:abcd:2::1/64
+Role: Router + Gateway for LAN-2
