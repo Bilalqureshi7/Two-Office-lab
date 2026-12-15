@@ -1,0 +1,5 @@
+Server - DNS/DHCP
+IP: 192.168.1.10/24
+IPv6: 2001:db8:abcd:1::10/64
+DNS: office1.local, office2.local
+DHCP Range: 192.168.1.50 - 192.168.1.100
