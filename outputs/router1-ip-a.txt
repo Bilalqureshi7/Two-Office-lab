@@ -1,0 +1,12 @@
+Router-1 - ip a output (Ubuntu - enp0s3)
+
+
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500
+    inet 10.0.2.15/24 brd 10.0.2.255 scope global dynamic enp0s3
+    inet 10.1.0.1/24 scope global enp0s3
+    inet 10.1.10.1/24 scope global enp0s3
+    inet 10.255.0.1/30 scope global enp0s3
+    inet6 2001:db8:abcd:1::1/64 scope global
+    inet6 2001:db8:abcd:10::1/64 scope global
+    inet6 2001:db8:abcd:ffff::1/64 scope global
+    inet6 fe80::a00:27ff:fe2a:xxxx/64 scope link
