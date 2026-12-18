@@ -11,6 +11,7 @@ Office-1                          WAN Link                         Office-2
                         |
                       [Server]
                     192.168.1.10
+  ![Topology](outputs/router%201.png)                  
 
 ## Addressing Table
 
