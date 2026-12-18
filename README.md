@@ -11,7 +11,7 @@ Office-1                          WAN Link                         Office-2
                         |
                       [Server]
                     192.168.1.10
-  outputs/IMG-20261219-WA0036(1).jpg                
+  ![Topology](outputs/IMG-20261219-WA0036%281%29.jpg)                
 
 ## Addressing Table
 
