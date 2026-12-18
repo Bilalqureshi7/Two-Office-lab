@@ -4,4 +4,3 @@
        valid_lft forever preferred_lft forever
     inet6 fe80::/64 scope link
        valid_lft forever preferred_lft forever
-default via fd00:1:0:99::1 dev enp0s3
