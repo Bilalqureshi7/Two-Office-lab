@@ -1,0 +1,2 @@
+2: enp0s3
+inet6 fd00:1:99::10/64 scope global
