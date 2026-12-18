@@ -23,8 +23,8 @@ Office-1                          WAN Link                         Office-2
 | WAN Link | WAN - 10.255.0.0/30 | Router-2 | WAN / eth0 | 10.255.0.2 | fd00:ff::2/64 |
 | Office-2 | Staff VLAN 20 - 10.2.20.0/24 | Router-2 | LAN / eth1 | 10.2.20.1 | fd00:2:2::1/64 |
 | Office-2 | Staff VLAN 20 | Staff PC | eth0 | 10.2.20.10 | fd00:2:2::10/64 |
-| Server LAN | Server LAN - 192.168.1.0/24 | Router-1 | Server / eth2 | 192.168.1.1 | fd00:1:99::1/64 |
-| Server LAN | Server LAN - 192.168.1.0/24 | Server | eth0 | 192.168.1.10 | fd00:1:99::10/64 |
+| Server LAN | Server LAN - 192.168.1.0/24 | Router-1 | Server / eth2 | 192.168.1.1 | fd00:1:0:99::1/64 |
+| Server LAN | Server LAN - 192.168.1.0/24 | Server | eth0 | 192.168.1.10 | fd00:1:0:99::10/64 |
 
 ## Notes
 - WAN link is point-to-point between Router-1 and Router-2.
