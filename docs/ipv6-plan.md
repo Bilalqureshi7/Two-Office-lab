@@ -2,6 +2,7 @@
 
 Firm Block: fd00:1::/48
 Full form: fd00:0001:0000:0000:0000:0000:0000:0000/48
+
 | Location | IPv4 Network | IPv6 Network (Compressed) | IPv6 Network (Full form) | Router IPv6 | Host IPv6 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Office-1 Staff VLAN 10 | 10.1.10.0/24 | fd00:1:0:1::/64 | fd00:0001:0000:0001:0000:0000:0000:0000/64 | fd00:1:0:1::1 | fd00:1:0:1::10 |
