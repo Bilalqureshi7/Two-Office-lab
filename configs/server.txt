@@ -1,3 +1,7 @@
-Server
-eth0 Server LAN: 192.168.1.10/24 - fd00:1:0:99::10/64
-Gateway: 192.168.1.1 - fd00:1:0:99::1/64
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP
+    inet 192.168.1.10/24 brd 192.168.1.255 scope global enp0s3
+    inet6 fd00:1:0:99::10/64 scope global
+       valid_lft forever preferred_lft forever
+    inet6 fe80::/64 scope link
+       valid_lft forever preferred_lft forever
+default via fd00:1:0:99::1 dev enp0s3
