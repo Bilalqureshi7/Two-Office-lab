@@ -10,5 +10,5 @@
        valid_lft forever preferred_lft forever
     inet6 fd00:1:0:99::10/64 scope global
        valid_lft forever preferred_lft forever
-        inet6 fe80::a00:27ff:fe3a:9b76/64 scope link proto kernel_ll
+    inet6 fe80::a00:27ff:fe3a:9b76/64 scope link
        valid_lft forever preferred_lft forever
