@@ -1,0 +1,28 @@
+Ping - Office-1 Staff to Office-2 Staff (IPv6)
+
+From: Staff Office-1 (2001:db8:abcd:1::100)
+To: Staff Office-2 (2001:db8:abcd:2::100)
+
+PING 2001:db8:abcd:2::100 (2001:db8:abcd:2::100) 56 data bytes
+64 bytes from 2001:db8:abcd:2::100: icmp_seq=1 ttl=62 time=2.1 ms
+64 bytes from 2001:db8:abcd:2::100: icmp_seq=2 ttl=62 time=1.8 ms
+64 bytes from 2001:db8:abcd:2::100: icmp_seq=3 ttl=62 time=1.9 ms
+64 bytes from 2001:db8:abcd:2::100: icmp_seq=4 ttl=62 time=2.0 ms
+
+--- 2001:db8:abcd:2::100 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss
+
+---
+Ping - Office-1 Server to Office-2 (IPv6)
+
+From: Server (2001:db8:abcd:1::10)
+To: Router-2 LAN (2001:db8:abcd:2::1)
+
+PING 2001:db8:abcd:2::1 56 data bytes
+64 bytes from 2001:db8:abcd:2::1: icmp_seq=1 ttl=62 time=1.5 ms
+64 bytes from 2001:db8:abcd:2::1: icmp_seq=2 ttl=62 time=1.4 ms
+
+--- ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss
+
+Result: SUCCESS - Offices can ping each other over IPv6 via OSPFv3
