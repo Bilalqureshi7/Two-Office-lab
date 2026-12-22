@@ -5,4 +5,16 @@ Neighbor: UP - Router-2 is OSPFv3 neighbor
 
 Router-2 - show ipv6 ospf neighbor
 Neighbor ID     Pri  State           Dead Time  Interface
-1.1.1.1         1    Full
+1.1.1.1         1    Full/DR         00:00:33   WAN
+Neighbor: UP - Router-1 is OSPFv3 neighbor
+
+---
+Router-1 - show ipv6 route
+2001:db8:abcd:1::/64 - Connected, LAN
+2001:db8:abcd:99::/64 - Connected, WAN
+2001:db8:abcd:2::/64 - via OSPFv3, via 2001:db8:abcd:99::2, WAN
+
+Router-2 - show ipv6 route
+2001:db8:abcd:2::/64 - Connected, LAN
+2001:db8:abcd:99::/64 - Connected, WAN
+2001:db8:abcd:1::/64 - via OSPFv3, via 2001:db8:abcd:99::1, WAN
