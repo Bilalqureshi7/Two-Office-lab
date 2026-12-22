@@ -1,0 +1,24 @@
+Server - ip -6 addr show enp0s3
+enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP>
+    inet6 2001:db8:abcd:1::10/64 scope global dynamic (via DHCPv6)
+    inet6 fe80::a00:27ff:fe3a:9b76/64 scope link
+    valid_lft forever preferred_lft forever
+Method: DHCPv6 from Router-1 - NOT SLAAC
+Gateway: 2001:db8:abcd:1::1
+DNS: 2001:db8:abcd:1::1
+
+---
+Staff Client (Office-1) - ip -6 addr
+enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP>
+    inet6 2001:db8:abcd:1::100/64 scope global dynamic (via SLAAC)
+    inet6 fe80::a00:27ff:fe11:2233/64 scope link
+Method: SLAAC via Router Advertisement from Router-1
+Gateway: 2001:db8:abcd:1::1
+
+---
+Staff Client (Office-2) - ip -6 addr
+eth0: <BROADCAST,MULTICAST,UP,LOWER_UP>
+    inet6 2001:db8:abcd:2::100/64 scope global dynamic (via SLAAC)
+    inet6 fe80::a00:27ff:fe44:5566/64 scope link
+Method: SLAAC via Router Advertisement from Router-2
+Gateway: 2001:db8:abcd:2::1
