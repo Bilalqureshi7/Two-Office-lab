@@ -1,0 +1,11 @@
+Router-2 - show ipv6 interface brief
+
+Interface                  Status  IPv6 Address
+LAN (enp0s3/eth0)          up      2001:db8:abcd:2::1/64
+                           fe80::2 link-local
+WAN                        up      2001:db8:abcd:99::2/64
+                           fe80::2 link-local
+lo                         up      ::1/128
+
+IPv6 forwarding: enabled
+IPv6 unicast-routing: enabled
