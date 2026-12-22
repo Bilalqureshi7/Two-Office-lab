@@ -1,0 +1,8 @@
+Router-1 - show ipv6 ospf neighbor
+Neighbor ID     Pri  State           Dead Time  Interface
+2.2.2.2         1    Full/DR         00:00:35   WAN
+Neighbor: UP - Router-2 is OSPFv3 neighbor
+
+Router-2 - show ipv6 ospf neighbor
+Neighbor ID     Pri  State           Dead Time  Interface
+1.1.1.1         1    Full
