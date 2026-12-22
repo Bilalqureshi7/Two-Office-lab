@@ -1,5 +1,36 @@
 Router-2 - Office-2
 LAN Interface: 192.168.2.1/24
 WAN Link: 10.0.0.2/30
-IPv6 LAN: 2001:db8:abcd:2::1/64
+IPv6 LAN: 2001:db8:abcd:2::/64
 Role: Router + Gateway for LAN-2
+
+# IPv6 - Step 1: Enable IPv6 + Addresses from plan
+ipv6 unicast-routing
+ipv6 forwarding: enabled
+
+LAN Interface (enp0s3 / eth0):
+  ipv4: 192.168.2.1/24
+  ipv6: 2001:db8:abcd:2::1/64
+
+WAN Interface:
+  ipv4: 10.0.0.2/30
+  ipv6: 2001:db8:abcd:99::2/64
+
+# Step 2: SLAAC for Staff
+# Staff LAN - SLAAC via Router Advertisement
+radvd - LAN interface:
+  RDNSS: 2001:db8:abcd:2::1
+  AdvAutonomous: on (SLAAC)
+  AdvManagedFlag: off
+  AdvOtherConfigFlag: on
+  Prefix: 2001:db8:abcd:2::/64
+
+# No DHCPv6 pool here - Servers are in Office-1 only
+
+# Step 3: OSPFv3 on WAN
+router ospfv3 1:
+  router-id: 2.2.2.2
+  interface WAN:
+    ipv6 ospfv3 1 area 0
+  interface LAN:
+    ipv6 ospfv3 1 area 0 passive
